@@ -9,7 +9,7 @@ import (
 	"github.com/DIEALOG/DIEALOG-backend/ent/stakeholder"
 	"github.com/DIEALOG/DIEALOG-backend/ent/stakeholdergroup"
 	"github.com/DIEALOG/DIEALOG-backend/ent/user"
-	"github.com/janghanul090801/collections"
+	"github.com/hanull09/collections"
 )
 
 type lastWordRepository struct {

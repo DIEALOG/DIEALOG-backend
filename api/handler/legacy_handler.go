@@ -5,7 +5,7 @@ import (
 
 	"github.com/DIEALOG/DIEALOG-backend/domain"
 	"github.com/gofiber/fiber/v3"
-	"github.com/janghanul090801/collections"
+	"github.com/hanull09/collections"
 )
 
 type UpdateLegacyRequest struct {

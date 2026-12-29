@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/DIEALOG/DIEALOG-crypto/domain"
-	"github.com/janghanul090801/collections"
+	"github.com/hanull09/collections"
 )
 
 type Legacy struct {
